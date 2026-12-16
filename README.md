@@ -11,7 +11,7 @@ A Fabric client mod for the **MycoRealm [MYCR]** guild on Wynncraft. It connects
 - Minecraft **1.21.11**
 - [Fabric Loader](https://fabricmc.net/use/)
 - [Fabric API](https://modrinth.com/mod/fabric-api)
-- A MycoRealm Discord account, linked to your Minecraft account (see **Getting started**)
+- A MycoRealm Discord account, linked to your Minecraft account (optional)
 
 ## Getting started
 
