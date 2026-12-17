@@ -1,21 +1,45 @@
-All Rights Reserved
+MycoBridge License - All Rights Reserved
 
-Copyright (c) 2026 MycoRealm [MYCR]
+Copyright (c) 2026 Batmanos1 (Gorjy) and MycoRealm [MYCR]. All rights reserved.
 
-This software and its associated files (the "Software") are proprietary and confidential to MycoRealm [MYCR].
+"MycoBridge" means the MycoBridge Minecraft mod, including its code, textures, built-in themes, sounds, text
+and documentation (the "Software"). "We" and "us" mean the copyright holders named above.
 
-1. Authorized Use
-Permission is granted solely to current, active members of the MycoRealm [MYCR] Wynncraft guild to download, install, and use the Software for personal gameplay on the Wynncraft server.
+1. Using the Software
+Anyone may download the Software from our official pages and use it for free, for their own play.
+Official pages: our GitHub releases page and our Modrinth and CurseForge project pages.
+You may share links to these official pages.
 
-2. Restrictions
-Unless explicitly authorized in writing by the copyright holder, you may not:
-- Distribute, share, upload, or make the Software (or any part of it) available to anyone outside of MycoRealm [MYCR];
-- Modify, decompile, reverse-engineer, or create derivative works based on the Software;
-- Host or redistribute the Software on public repositories, mod platforms (such as Modrinth or CurseForge), or third-party websites;
-- Use the Software if you are no longer a member of MycoRealm [MYCR].
+2. What you may not do
+All rights not given in section 1 are reserved. Without our written permission you may not:
+  a) share, re-upload, mirror, sell or otherwise distribute the Software or any part of it, including in
+     modpacks;
+  b) modify the Software, or make, publish or share any modified version or any work made from its code or
+     assets;
+  c) remove or change its copyright notices, update signature checks or credits;
+  d) present the Software, or anything made from it, as your own or as an official MycoBridge release.
 
-3. Termination
-Your right to use the Software automatically terminates if you breach any of these terms or leave MycoRealm [MYCR]. Upon termination, you must delete all copies of the Software in your possession.
+3. Themes and other content you make
+Themes, badges, rank names and other content you make with the Software's built-in tools belong to you. By
+uploading a theme to the in-game theme catalogue, you allow us to store it, show it to other players and let
+them download and use it. You confirm that you have the right to share it. We may hide or remove anything in
+the catalogue.
 
-4. Disclaimer
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED. IN NO EVENT SHALL THE AUTHOR(S) OR COPYRIGHT HOLDER(S) BE LIABLE FOR ANY CLAIM, DAMAGES, OR IN-GAME ACCOUNT PENALTIES ARISING FROM THE USE OF THE SOFTWARE.
+4. Online services
+Some features connect to online services: the Wynncraft API (to find your guild), a guild's bot (for chat,
+ranks and channels), our Sporax bot (for the theme catalogue and the guild bot list) and GitHub, Modrinth or
+CurseForge (for updates). These services may change, slow down or stop at any time. We may block access to our
+services for anyone who misuses them.
+
+5. Other games and companies
+MycoBridge is a fan project. It is not affiliated with or endorsed by Wynncraft, Mojang Studios, Microsoft or
+Discord. You must follow the rules of Wynncraft, Minecraft and Discord when you use the Software. You are
+responsible for how you use it.
+
+6. Ending this license
+If you break these terms, your right to use the Software ends. You must then delete every copy you have.
+
+7. No warranty
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED. IN NO EVENT SHALL THE
+COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES (INCLUDING IN-GAME ACCOUNT PENALTIES OR LOST DATA) OR OTHER
+LIABILITY ARISING FROM THE SOFTWARE OR ITS USE.
