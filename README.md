@@ -1,126 +1,63 @@
 # MycoBridge
 
-A Fabric client mod for the **MycoRealm [MYCR]** guild on Wynncraft. It connects your game to the guild's Discord server, so you can read and chat in Discord channels, see pictures and get notifications without leaving Minecraft.
+> Your Wynncraft guild's Discord, inside the game. I made MycoBridge for my guild **MycoRealm [MYCR]**: it brings our Discord channels, guild ranks and badges into Minecraft, with windows you can restyle with your own themes.
 
-> **Still in active development.** Expect changes, and please report bugs in the guild Discord.
+**Minecraft 1.21.11 · Fabric · client-side only**
 
----
+## What it does
+- **Discord in the game:** open your guild's Discord with `/dc`. Read and write in its channels, see pictures and GIFs, get notifications, and pin your favourite channels. Messages support markdown.
+- **Guild chat relay:** your Wynncraft guild chat is copied to the guild's Discord, and Discord's main chat shows up in your game chat. Anyone can keep their own messages off Discord by typing `relay opt out` in guild chat.
+- **Ranks and badges:** your guild can make its own ranks and badges, with colours, effects and a description. They show in guild chat and under nametags. Hover over one to see what it means.
+- **Themes:** change how every MycoBridge window looks. Pick a preset, draw your own with the built-in theme maker, or get one from the theme catalogue that every player shares. Your theme's badge shows next to your name for other MycoBridge players.
+- **Guild editor:** the guild owner manages ranks, Discord channel access and who may help, all from the game.
+- **Updates:** new versions are signed, so the mod checks each download is genuine before installing it. You can read what changed in each version with `/mb changelog`.
 
-## Requirements
+Open the menu with `/mb` to get started. Everything is also explained in the in-game **Help** page.
 
-- Minecraft **1.21.11**
-- [Fabric Loader](https://fabricmc.net/use/)
-- [Fabric API](https://modrinth.com/mod/fabric-api)
-- A MycoRealm Discord account, linked to your Minecraft account (optional)
+## Who can use it
+- **MycoRealm members** get everything: Discord, the relay, ranks and themes.
+- **Everyone else** gets themes, the theme catalogue and a profile, and shows as a **Visitor** to other MycoBridge players.
+- **Any guild running its own bot** is coming in the next update.
 
-## Getting started
+## Installing
+1. Install [Fabric Loader](https://fabricmc.net/use/) for Minecraft **1.21.11**.
+2. Put [Fabric API](https://modrinth.com/mod/fabric-api) and the MycoBridge jar in your `mods` folder.
+3. Start the game and type `/mb`.
 
-1. Put the MycoBridge jar (and Fabric API) in your `mods` folder and start the game.
-2. In Discord, ask the bot for a link code, then type `/dc link <code>` in game.
-3. Type `/dc` to open the Discord window.
+Download MycoBridge only from the [GitHub releases](https://github.com/Batmanos1/mycobridge/releases), Modrinth or CurseForge.
 
----
+## Playing fair
+MycoBridge follows Wynncraft's and Minecraft's rules:
+- It **never** sends chat, commands or clicks to Wynncraft for you, and has no automation of any kind.
+- It **never** changes anyone's Wynncraft guild rank. Those are only changed in Wynncraft's own `/guild manage` menu. MycoBridge only reads them.
+- The relay only runs while you're actually playing, never from an idle or unattended game.
 
-## Features
+## What it checks and connects to
+- **Your Minecraft account:** the bot asks Mojang to confirm it's really you when you connect, the same way servers do. Your password and login token never leave your game.
+- **Wynncraft's public API:** used to find which guild you're in and your guild rank.
+- **Sporax**, MycoRealm's Discord bot: handles the Discord channels, messages, ranks, account linking and the theme catalogue.
+- **GitHub, Modrinth or CurseForge:** used to check for updates and to read changelogs.
 
-### Discord in game
-- **Discord window:** browse channels, categories and forum posts, read history and send messages, all from in game.
-- **Favourite channels:** pin the ones you use most. A right-click menu on each channel has more options.
-- **Guild chat relay:** your guild chat is relayed to Discord and Discord replies show up in game. You can turn it off any time.
-- **Discord formatting:** bold, italics, code, spoilers, mentions and clickable links all show properly.
-
-### Pictures
-- Pictures and GIFs from Discord show as previews in chat and in the Discord window.
-- Click a preview to open it full size.
-- GIFs can be animated or still.
-
-### Badges and the mushroom
-- Other mod users get a **mushroom** next to their name in chat, in the tab list and above their heads, so you can see who's on the bridge.
-- A **green mushroom** means that player is relaying guild chat right now.
-- Each theme comes with its own badge, so others see the one you picked.
-
-### Themes
-- Built-in themes: **Default**, **Craftsmas**, **Grayscale** and **Sporax**.
-- **Make your own in game:** draw each texture pixel by pixel over a faded guide of the original. There are pen, fill, line, shapes, dither, shading, mirror, select/copy/paste, a colour picker and a **glow** tool for underglows. Standard shortcuts work (Ctrl+Z, Ctrl+C, Ctrl+V…).
-- Add your own picture as the chat background. It's darkened so text stays readable.
-- **Colour grade** a whole theme or a single texture: hue, saturation, brightness, contrast and tint.
-- Right-click a theme card to use, edit, colour grade, duplicate or delete it. Built-in themes can't be edited, but you can duplicate one and edit the copy.
-- Advanced: import a full texture atlas made from the templates in `docs/textures`.
-
-### Notifications
-- Get a ping when someone mentions you, for announcements and when a mod update comes out.
-- Turn notifications on or off for each channel or category.
-
-### Updates
-- The mod checks for new versions and can update itself. Every update is signed and checked before it's installed.
-- Read what changed in each version with `/md changelog`.
-
----
+If you don't agree to these checks, please don't use the mod.
 
 ## Commands
-
 | Command | What it does |
 |---|---|
-| `/dc` (or `/discord`) | Open the Discord window |
-| `/dc <message>` | Send a message to the bridge channel |
-| `/dc link <code>` | Link your Discord account using the code from the bot |
-| `/dc nick <nickname>` | Set your nickname on the bridge |
-| `/dc relay [on\|off]` | Turn guild chat relaying on or off (no argument toggles it) |
-| `/dc relay learn <message>` | Teach the mod what your guild chat looks like, by pasting a guild chat line |
-| `/dc help` / `/md help` | List every command (click one to type it) |
-| `/md update` | Install the latest update |
-| `/md update check` | Check whether an update is out |
-| `/md changelog` | Read what changed in each version |
+| `/mb` | Open the menu |
+| `/dc` | Open the Discord window |
+| `/dc <message>` | Send a message to the guild's Discord chat |
+| `/dc link <code>` | Link your Discord account (get the code with `/link` in Discord) |
+| `/dc relay [on\|off]` | Turn the guild chat relay on or off |
+| `/mb rank` | See your ranks (`/mb rank <player>` for someone else's) |
+| `/mb ranks` | Open the guild editor |
+| `/mb changelog` | Read what changed in each version |
+| `/mb help` | List every command |
 
-In guild chat, type `relay opt out` to keep your messages off Discord, or `relay opt in` to allow them again.
+## Credits
+- Made by **Batmanos1** (aka Gorjy) for **MycoRealm [MYCR]**.
+- Thanks to everyone in the guild who tested it and reported bugs.
 
-`/dc` commands only work once your account has been verified with the bridge. `/md` commands work for everyone.
-
----
-
-## Privacy and how it works
-
-- MycoBridge talks to **Sporax**, the guild's bot, over a secure WebSocket connection. Your game never logs into Discord, and the mod never sees a Discord token.
-- **Guild chat relay** sends only guild chat messages, and only while relaying is on. Anyone can opt out with `/dc relay off` or `relay opt out`.
-- **Pictures** load straight from Discord's media servers (or Tenor/Giphy for GIFs), falling back to the bot if that fails. Those sites therefore see your IP address, just like opening the picture in a browser would. To always go through the bot instead, set `imagesFromWeb` to `false`.
-- **Updates** are downloaded from this GitHub repository and checked against a signature before they're installed.
-- The mod keeps everything it saves in a `mycobridge` folder in your game folder: settings, favourite channels and your themes.
-
----
-
-## Configuration
-
-Most settings are in the game: open the Discord window with `/dc` and use the settings and themes screens. Everything is also saved in:
-
-```
-.minecraft/mycobridge/config/mycobridge.json
-```
-
-Some useful options:
-
-| Option | Default | What it does |
-|---|---|---|
-| `relayGuildChat` | `true` | Relay your guild chat to Discord |
-| `showImages` | `true` | Show picture previews |
-| `animateGifs` | `true` | Play GIFs instead of showing them still |
-| `imagesFromWeb` | `true` | Load pictures straight from Discord, Tenor or Giphy (false = always through the bot) |
-| `openLinks` | `true` | Let links in messages be clicked |
-| `showUserIcons` | `true` | Show the mushroom and badges next to other mod users |
-| `chatBadge` | `true` | Show your theme's badge in chat |
-| `notifyMentions` | `true` | Notify you when you're mentioned |
-| `notifyAnnouncements` | `true` | Notify you about announcements |
-| `notifyUpdates` | `true` | Notify you when a mod update is out |
-| `checkForUpdates` | `true` | Check for new versions on startup |
-| `idleMinutes` | `10` | Minutes of inactivity before you show as idle |
-
-Your own themes are in `.minecraft/mycobridge/themes/`. You can also open that folder from a theme's right-click menu.
-
----
-
-## Disclaimer
-
-MycoBridge is a fan-made mod for the MycoRealm guild. It is not affiliated with or endorsed by Wynncraft, Mojang, Microsoft or Discord. It only changes what you see on your own screen and doesn't automate gameplay, but check Wynncraft's rules yourself if you're unsure. Use it at your own risk.
+MycoBridge is a fan project. It isn't affiliated with or endorsed by Wynncraft, Mojang Studios, Microsoft or Discord.
 
 ## License
-
-See [LICENSE](https://github.com/Batmanos1/mycobridge/blob/main/LICENSE).
+All Rights Reserved. You may download and use MycoBridge for free, but you may not change, re-upload or share it. Modpacks may include it if it's downloaded from Modrinth or CurseForge, or if they credit it properly. See [LICENSE](https://github.com/Batmanos1/mycobridge/blob/main/LICENCE) for the full terms.
